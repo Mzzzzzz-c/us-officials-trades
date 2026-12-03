@@ -1,0 +1,33 @@
+{
+ "doc_id": "20035601",
+ "filed": "2026-12-02",
+ "filer": {
+  "name": "Hon. Debbie Dingell",
+  "state_dst": "MI06",
+  "status": "Member"
+ },
+ "first": "Debbie",
+ "last": "Dingell",
+ "parser": 3,
+ "state_dst": "MI06",
+ "status": "ok",
+ "suffix": "",
+ "transactions": [
+  {
+   "amount_max": 50000,
+   "amount_min": 15001,
+   "asset": "Coca-Cola Company",
+   "asset_type": "ST",
+   "idx": 1,
+   "notified": "2026-11-30",
+   "owner": "SELF",
+   "status": "New",
+   "subholding": "Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust",
+   "ticker": "KO",
+   "tx_date": "2026-11-23",
+   "type": "SF"
+  }
+ ],
+ "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+ "year": 2026
+}
