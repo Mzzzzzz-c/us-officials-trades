@@ -4131,6 +4131,12 @@
    "src": "parqet",
    "tried": "2026-10-01"
   },
+  "CHGCF": {
+   "fill": true,
+   "ok": true,
+   "src": "parqet",
+   "tried": "2026-12-16"
+  },
   "CHGCY": {
    "fill": true,
    "ok": true,
@@ -15925,6 +15931,12 @@
    "src": "parqet",
    "tried": "2026-10-01"
   },
+  "PBT": {
+   "fill": true,
+   "ok": true,
+   "src": "parqet",
+   "tried": "2026-12-16"
+  },
   "PBYI": {
    "fill": true,
    "ok": true,
@@ -18934,6 +18946,10 @@
    "ok": true,
    "src": "parqet",
    "tried": "2026-10-01"
+  },
+  "SKYD": {
+   "ok": false,
+   "tried": "2026-12-16"
   },
   "SKYW": {
    "fill": true,
