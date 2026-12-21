@@ -1324,6 +1324,13 @@
  "ANSS": {
   "sic": null
  },
+ "ANT": {
+  "cik": 2130357,
+  "exch": "Nasdaq",
+  "name": "Anthropic, PBC",
+  "sic": 7372,
+  "sicd": "Services-Prepackaged Software"
+ },
  "ANTM": {
   "sic": null
  },

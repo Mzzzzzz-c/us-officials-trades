@@ -1264,6 +1264,13 @@
    "src": "parqet",
    "tried": "2026-10-01"
   },
+  "ANT": {
+   "fill": false,
+   "light": false,
+   "ok": true,
+   "src": "fmp",
+   "tried": "2026-12-21"
+  },
   "ANTM": {
    "fill": true,
    "ok": true,
@@ -22167,6 +22174,10 @@
    "ok": true,
    "src": "fmp",
    "tried": "2026-10-01"
+  },
+  "VMRK": {
+   "ok": false,
+   "tried": "2026-12-21"
   },
   "VMW": {
    "fill": true,
